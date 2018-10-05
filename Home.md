@@ -1,8 +1,8 @@
 # 1)Git/Github PR로 이름쓰기 실습
 
-## 실습과정설명 글 및 후기(소감)
+## 실습과정설명 글 및 후기(소감)<pre>
 프로젝트 오너가 저장소를 생성 <br>
-`git bash`를 사용하여 원격저장소를 등록 후 `README`파일을 만들어 `push`
+`git bash`를 사용하여 원격저장소를 등록 후 `README`파일을 만들어 `push` <br>
 팀원 개개인이 저장소를 fork하고 `clone`하여 메시지를 `push`
 `pull-request` 실행
 `rebase`실행 후 팀원의 파일 모두 `merge`
@@ -27,7 +27,7 @@
 소감) github 프로그램의 의의를 알게됐다.
         혼자서 문제를 해결하지 않고 팀원들의 힘을 모아 오류를 해결하는 그 모든것이 github다!
 (Push하는방법, Pull Request 방법, rebase을 쓰는이유와 방법 포함)
-
+</pre>
 -troubleshooting 사례 설명 (문제해결사례)
 1. 기존 README파일에 commit한 내용이 없어서 오류가 뜸 -> add후 commit을 해주어야 함
 2. 맨 처음 프로젝트 페이지를 가져올 때 clone이 아닌  remote를 사용해서 가져와야한다
