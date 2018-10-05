@@ -34,9 +34,46 @@
 3. repository 생성시 organization을 설정 후 생성해야한다
 4. pull request후 rebase를 사용할 때 README파일을 수정 후 rebase --continue를 진행하고 강제로 push를 해야한다.
 
+#2) uftrace 프로젝트 소개#
+	##uftrace 란?##
 
- 
+	C/C++프로그램을 위한 tracing 하는 기능으로, kernel의 ftrace framework를 모티브로 record하고 replay하는 기능이다.
+	
+	uftrace는 
+	1) 함수가 얼마나 call 되었는지 확인 가능하다.
+	2) A라는 함수 B C를 지정했을때 각각을 P라는 주소로 받아서 p를 콜 => 어떤 함수가 들어와서 call되었는지 call time trace, exclusive time 를 확인 가능하여 
+	 모르는 소스를 확인하기도 쉽다는 장점이 있다.
+	3) call 수 또는 시간이 많이 걸리는 함수를 기준으로 줄 세워서,  graphic적으로도 tracing 확인이 가능하다.
 
+	uftrace의 강점은  User + Lib + Kernel을 tracing 가능(잘 모르는 lib의 문제도 uftrace가 실행의 문제점을 파악해줘서 해결 가능)하다
+	
+
+	##virtualbox + ubuntu server 세팅법##
+	
+	1. virtualbox(VirtualBox-5.2.18-124319-Win.exe)와 ubuntu server(ubuntu-18.04.1-live-server-amd64.iso)설치 후 Oracle VM VirtualBox 관리자를 실행한다.
+	2. [새로만들기]를 누르고 가상머신의 이름을 'linux' 종류를 'Linux'로 설정하고 버전을 'Ubuntu (64-bit)'로 설정한다.
+	3. 가상머신에 할당할 RAM크기를 4096MB로 설정한다.
+	4. 새 가상 하드디스크를 만든다.
+	
+	5. 하드디스크의 파일종류를 VID로 설정한다.
+	
+	6. 동적할당으로 하드드라이브에 저장한다.
+	
+	7. 파일 위치를 설정하고 새 가상 하드디스크의 크기를 20GB로 설정한 후 만들기를 누른다.
+	
+	8. 설치된 Ubuntu server를 확인하고 [설정]에 들어간다.
+	
+	9. [설정] -> [저장소]의 컨트롤러:IDE의 광학드라이브를 ubuntu-18.04.1-live-server-amd64.iso로 설정한 후 확인을 누르면 셋팅이 완료된다.
+	
+	##uftrace 설치방법##
+Git Bash창을 킨다.
+$sudo apt-get update && sudo 
+	##uftrace 사용법##
+
+
+
+
+------------------------------------------------
 2)uftrace 프로젝트 소개
 
 -uftrace 란?
