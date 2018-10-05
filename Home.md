@@ -9,8 +9,8 @@
 
 * Push 방법: $ git push origin master
 * Pull Request 방법: push이후 fork해서 만들어진 프로젝트 페이지로 이동
-		New pull-request 버튼을 클릭  
-		Pull-request 보내기
+		     New pull-request 버튼을 클릭  
+		     Pull-request 보내기
 		프로젝트 페이지에서 만들어진 pull-request 확인
 * rebase를 쓰는 이유:  	commit을 역사의 한단위 '블럭' 이라 하고 블럭들의 모임을 'tree'라 할때
 			내가 쌓은 불럭을 잠시 빼고 나머지 기준이 되는 tree를 최신 업데이트 한 후에
