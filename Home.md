@@ -1,21 +1,21 @@
 # 1)Git/Github PR로 이름쓰기 실습
 
-## 실습과정설명 글 및 후기(소감)
+## 실습과정설명 글 및 후기(소감)<pre>
 프로젝트 오너가 저장소를 생성 <br>
 `git bash`를 사용하여 원격저장소를 등록 후 `README`파일을 만들어 `push` <br>
-팀원 개개인이 저장소를 fork하고 `clone`하여 메시지를 `push`<br>
-`pull-request` 실행<br>
-`rebase`실행 후 팀원의 파일 모두 `merge`<br>
+팀원 개개인이 저장소를 fork하고 `clone`하여 메시지를 `push`
+`pull-request` 실행
+`rebase`실행 후 팀원의 파일 모두 `merge`
 
 * Push 방법: $ git push origin master
-* Pull Request 방법: push이후 fork해서 만들어진 프로젝트 페이지로 이동<br>
-		     New pull-request 버튼을 클릭  <br>
-		     Pull-request 보내기<br>
-		     프로젝트 페이지에서 만들어진 pull-request 확인<br>
+* Pull Request 방법: push이후 fork해서 만들어진 프로젝트 페이지로 이동
+		     New pull-request 버튼을 클릭  
+		     Pull-request 보내기
+		프로젝트 페이지에서 만들어진 pull-request 확인
 * rebase를 쓰는 이유:  	commit을 역사의 한단위 '블럭' 이라 하고 블럭들의 모임을 'tree'라 할때
 			내가 쌓은 불럭을 잠시 빼고 나머지 기준이 되는 tree를 최신 업데이트 한 후에
 			그 위에 다시 내 블럭을 쌓아 올릴때 사용
-		    타인의 base위에 새로운 내 데이터를 올리기 위해
+		    타인의 변경된 base위에 추가한 내 데이터를 올리기 위해
 		    기존에 있던 내 base를 rewind하고 rebase해 준 후에 합쳐준다
 	  쓰는 방법: 	$ git remote add upstream URL
 			$ git fetch upstream master
@@ -27,6 +27,7 @@
 소감) github 프로그램의 의의를 알게됐다.
         혼자서 문제를 해결하지 않고 팀원들의 힘을 모아 오류를 해결하는 그 모든것이 github다!
 (Push하는방법, Pull Request 방법, rebase을 쓰는이유와 방법 포함)
+</pre>
 -troubleshooting 사례 설명 (문제해결사례)
 1. 기존 README파일에 commit한 내용이 없어서 오류가 뜸 -> add후 commit을 해주어야 함
 2. 맨 처음 프로젝트 페이지를 가져올 때 clone이 아닌  remote를 사용해서 가져와야한다
