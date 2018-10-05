@@ -104,7 +104,7 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 
 * CASE5. 크롬에서 .json파일 로드하기
 
-`chrome://tracing`에서 <uftrace-osseu17-master/chrome_tracing_examples>에 있는 clang_internal.json파일을 로드한다.
+`chrome://tracing`에서 `<uftrace-osseu17-master/chrome_tracing_examples>`에 있는 `clang_internal.json`파일을 로드한다.
 
 크롬의 문제로 렉걸림 발생.
 
