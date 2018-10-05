@@ -85,7 +85,7 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 
  주어진 데이터 파일에서 함수를 추적하여 하나하나 인쇄한다.
 
-- `$uftrace replay -D #(number)` : DEPTH=#인 함수를 추적하여 보여준다.
+`$uftrace replay -D #(number)` : DEPTH=#인 함수를 추적하여 보여준다.
 
  
 
@@ -93,7 +93,7 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 
  이 명령은 주어진 데이터 파일에서 추적 데이터를 수집하고 통계를 인쇄한다. 요약정보, 기본적인 기능의 통계를 보여준다.
 
-- `$ uftrace report -s self` : `waiting` 시간을 배제하고 오래 걸리는 순서대로 정렬 
+ `$ uftrace report -s self` : `waiting` 시간을 배제하고 오래 걸리는 순서대로 정렬 
 
  
 
@@ -103,7 +103,7 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 
 따라서, 아무리 많음 함수가 실행이 되더라도 한 줄로 뜸
 
-- `$ uftrace graph ultra_scan` : 많이 불리는 함수를 모아서 볼 수 있음
+ `$ uftrace graph ultra_scan` : 많이 불리는 함수를 모아서 볼 수 있음
 
  
 
@@ -111,7 +111,7 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 
 `chrome://tracing`에서 <uftrace-osseu17-master/chrome_tracing_examples>에 있는 clang_internal.json파일을 로드한다.
 
-*크롬의 문제로 렉걸림 발생.
+크롬의 문제로 렉걸림 발생.
 
  
 
