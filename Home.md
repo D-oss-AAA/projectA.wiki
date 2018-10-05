@@ -24,7 +24,7 @@
 			`$ git rebase --continue`<br>
 			`$ git push origin master -f`<br>
 
-소감) <br>
+소감 <br>
 `git`을 사용함으로 오픈소스에 대한 전반적인 이해를 높일 수 있었다. 또한, `github`의 의의를 알게됐다.
 ### 혼자서 문제를 해결하지 않고 팀원들의 힘을 모아 오류를 해결하는 그 모든것이 `github`다!<br><br>
 
