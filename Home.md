@@ -75,7 +75,7 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 7.	`$ cd test && -pg s-abc.c && ../uftrace ./a.out && cat s-abc.c`
 `test`로 이동하고 위 설정을 입력하여 `uftrace`의 설치를 완료한다.
 
-	## uftrace 사용법
+## uftrace 사용법
 	주어진 데이터 파일에서 `$ uftrace + 명령어(중에 알고자 하는 방향에 맞게 선택)`로 사용한다.
 1.	`$ uftrace -A fib@arg1 -R fib@retval fibonacci 5`
 C/C++의 실행 흐름에서 `function call`을 `tracing`하여 함수의 각 실행과정에서 걸리는 시간과 함수의 각 문장의 호출 횟수를 확인. 리턴 값을 `tracing`하여 `return value`를 `tracing`.
