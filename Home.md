@@ -17,7 +17,7 @@
 			그 위에 다시 내 블럭을 쌓아 올릴때 사용<br>
 		    타인의 변경된 base위에 추가한 내 데이터를 올리기 위해<br>
 		    기존에 있던 내 base를 rewind하고 rebase해 준 후에 합쳐준다<br>
-	  쓰는 방법: 	$ git remote add upstream URL<br>
+	  쓰는 방법: <br>	$ git remote add upstream URL<br>
 			$ git fetch upstream master<br>
 			$ git rebase upstream/master<br>
 			  notepad로 수정<br>
