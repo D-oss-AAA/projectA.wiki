@@ -75,24 +75,24 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 
 # 3)`uftrace osseu17` 실습 설명
 
-* CASE1. `$uftrace info`
+* CASE1. `$ uftrace info`
 
 주어진 데이터 파일에 있는 정보 문서를 읽어준다.
 
-* CASE2. `$uftrace replay`
+* CASE2. `$ uftrace replay`
 
  주어진 데이터 파일에서 함수를 추적하여 하나하나 인쇄한다.
 
 `$ uftrace replay -D #(number)` : DEPTH=#인 함수를 추적하여 보여준다.
 
-* CASE3. `$uftrace report`
+* CASE3. `$ uftrace report`
 
  이 명령은 주어진 데이터 파일에서 추적 데이터를 수집하고 통계를 인쇄한다. 요약정보, 기본적인 기능의 통계를 보여준다.
 
  `$ uftrace report -s self` : `waiting` 시간을 배제하고 오래 걸리는 순서대로 정렬 
 
  
-* CASE4. `$uftrace graph`
+* CASE4. `$ uftrace graph`
 
  함수 이름을 생략하면 main이 사용되고 해당 기능을 실행하는데 소요된 총 시간을 보여준다. 
 
