@@ -17,7 +17,7 @@
 			그 위에 다시 내 블럭을 쌓아 올릴때 사용<br>
 		    타인의 변경된 `base`위에 추가한 내 데이터를 올리기 위해<br>
 		    기존에 있던 내 `base`를 `rewind`하고 `rebase`해 준 후에 합쳐준다<br>
-	  쓰는 방법: <br>	`$ git remote add upstream URL`<br>
+	* 쓰는 방법: <br>	`$ git remote add upstream URL`<br>
 			`$ git fetch upstream master`<br>
 			`$ git rebase upstream/master`<br>
 			  `notepad로 수정`<br>
@@ -25,12 +25,12 @@
 			`$ git push origin master -f`<br>
 
 소감) <br>
-git을 사용함으로 오픈소스에 대한 전반적인 이해를 높일 수 있었다. 또한, github의 의의를 알게됐다.
-### 혼자서 문제를 해결하지 않고 팀원들의 힘을 모아 오류를 해결하는 그 모든것이 github다!<br><br>
+`git`을 사용함으로 오픈소스에 대한 전반적인 이해를 높일 수 있었다. 또한, `github`의 의의를 알게됐다.
+### 혼자서 문제를 해결하지 않고 팀원들의 힘을 모아 오류를 해결하는 그 모든것이 `github`다!<br><br>
 
--troubleshooting 사례 설명 (문제해결사례)
-1. 기존 README파일에 commit한 내용이 없어서 오류가 뜸 -> add후 commit을 해주어야 함
-2. 맨 처음 프로젝트 페이지를 가져올 때 clone이 아닌  remote를 사용해서 가져와야한다
+-`troubleshooting` 사례 설명 (문제해결사례)
+1. 기존 `README`파일에 `commit`한 내용이 없어서 오류가 뜸 -> `add`후 `commit`을 해주어야 함
+2. 맨 처음 프로젝트 페이지를 가져올 때 clone이 아닌 `remote`를 사용해서 가져와야한다
 3. repository 생성시 organization을 설정 후 생성해야한다
 4. pull request후 rebase를 사용할 때 README파일을 수정 후 rebase --continue를 진행하고 강제로 push를 해야한다.
 
