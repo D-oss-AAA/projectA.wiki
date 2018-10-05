@@ -1,45 +1,38 @@
-안녕하세요 kosslab 송태웅 입니다.
-
- 
-
-오픈소스 참여실습 프로그램로 평가를한다는게
-
-마음에 들지않지만 어쩔수없이 해야할듯합니다..
-
- 
-
-그래도 2일간 공부하고 작업한내용 정리한다는
-
-생각으로 wiki 글 정리해주시면 꼼꼼히 확인하겠습니다!
-
-전체적으로 블로글 쓰듯이 wiki에 markdown으로 정리해주세요!
-
- 
-
-wiki 글 완료하는데로 taeung@kosslab.kr 로
-
-프로젝트 wiki 링크보내주세요!
-
-예시) https://github.com/D-oss-AAA/projectA/wiki
-
- 
-
-기한은 오늘밤 12시전입니다.
-
- 
-
-공개SW체험캠프 평가 wiki 작성법:
-
- 
-
 1)Git/Github PR로 이름쓰기 실습
 
 -실습과정설명 글 및 후기(소감)
+프로젝트 오너가 저장소를 생성
+git bash를 사용하여 원격저장소를 등록 후 README파일을 만들어 push
+팀원 개개인이 저장소를 fork하고 clone하여 메시지를 push
+pull-request 실행
+rebase실행 후 팀원의 파일 모두 merge
 
+* Push 방법: $ git push origin master
+* Pull Request 방법: push이후 fork해서 만들어진 프로젝트 페이지로 이동
+		New pull-request 버튼을 클릭  
+		Pull-request 보내기
+		프로젝트 페이지에서 만들어진 pull-request 확인
+* rebase를 쓰는 이유:  	commit을 역사의 한단위 '블럭' 이라 하고 블럭들의 모임을 'tree'라 할때
+			내가 쌓은 불럭을 잠시 빼고 나머지 기준이 되는 tree를 최신 업데이트 한 후에
+			그 위에 다시 내 블럭을 쌓아 올릴때 사용
+		    타인의 base위에 새로운 내 데이터를 올리기 위해
+		    기존에 있던 내 base를 rewind하고 rebase해 준 후에 합쳐준다
+	  쓰는 방법: 	$ git remote add upstream URL
+			$ git fetch upstream master
+			$ git rebase upstream/master
+			  notepad로 수정
+			$ git rebase --continue
+			$ git push origin master -f
+
+소감) github 프로그램의 의의를 알게됐다.
+        혼자서 문제를 해결하지 않고 팀원들의 힘을 모아 오류를 해결하는 그 모든것이 github다!
 (Push하는방법, Pull Request 방법, rebase을 쓰는이유와 방법 포함)
 
 -troubleshooting 사례 설명 (문제해결사례)
-
+1. 기존 README파일에 commit한 내용이 없어서 오류가 뜸 -> add후 commit을 해주어야 함
+2. 맨 처음 프로젝트 페이지를 가져올 때 clone이 아닌  remote를 사용해서 가져와야한다
+3. repository 생성시 organization을 설정 후 생성해야한다
+4. pull request후 rebase를 사용할 때 README파일을 수정 후 rebase --continue를 진행하고 강제로 push를 해야한다.
 (다양한 문제상황들 써주시면 더 좋습니다!)
 
  
