@@ -66,40 +66,16 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 	## uftrace 사용법
 
 
-
-
-------------------------------------------------
-2)uftrace 프로젝트 소개
-
--uftrace 란?
-
--virtualbox + ubuntu server 세팅법
-
--uftrace 설치방법
-
--uftrace 사용법
+## uftrace 사용법
 
  
 
-참고자료 및 링크:
-
-github.com/namhyung/uftrace/wiki
-
-https://github.com/namhyung/uftrace/blob/master/README.md
-
-https://www.dropbox.com/s/db4frhwsmu3riho/kosslab%EC%84%B8%EB%AF%B8%EB%82%98_uftrace%EC%86%8C%EA%B0%9C.pdf?dl=0
-
-https://www.dropbox.com/s/cppqy79yiwbadh3/uftrace.pdf?dl=0
 
  
 
-3)uftrace osseu17 실습 설명(몇개case)
+# 3)uftrace osseu17 실습 설명
 
-github.com/taeung/uftrace-osseu17
 
-접속하고 받을수있는 example중에서
-
-몇개 선택해서 설명해주는 글 작성
 
  
 
