@@ -28,7 +28,7 @@
 `git`을 사용함으로 오픈소스에 대한 전반적인 이해를 높일 수 있었다. 또한, `github`의 의의를 알게됐다.
 ### 혼자서 문제를 해결하지 않고 팀원들의 힘을 모아 오류를 해결하는 그 모든것이 `github`다!<br><br>
 
--`troubleshooting` 사례 설명 (문제해결사례)
+## `troubleshooting` 사례 설명 (문제해결사례)
 1. 기존 `README`파일에 `commit`한 내용이 없어서 오류가 뜸 -> `add`후 `commit`을 해주어야 함
 2. 맨 처음 프로젝트 페이지를 가져올 때 clone이 아닌 `remote`를 사용해서 가져와야한다
 3. repository 생성시 organization을 설정 후 생성해야한다
