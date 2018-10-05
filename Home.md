@@ -66,16 +66,52 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 	## uftrace 사용법
 
 
-## uftrace 사용법
+## `uftrace` 사용법
 
  
 
 
  
 
-# 3)uftrace osseu17 실습 설명
+# 3)`uftrace osseu17` 실습 설명
 
+* CASE1. `$uftrace info`
 
+ 주어진 데이터 파일에 있는 정보 문서를 읽어준다.
+
+ 
+
+* CASE2. `$uftrace replay`
+
+ 주어진 데이터 파일에서 함수를 추적하여 하나하나 인쇄한다.
+
+- `$uftrace replay -D #(number)` : DEPTH=#인 함수를 추적하여 보여준다.
+
+ 
+
+* CASE3. `$uftrace report`
+
+ 이 명령은 주어진 데이터 파일에서 추적 데이터를 수집하고 통계를 인쇄한다. 요약정보, 기본적인 기능의 통계를 보여준다.
+
+- `$ uftrace report -s self` : `waiting` 시간을 배제하고 오래 걸리는 순서대로 정렬 
+
+ 
+
+* CASE4. `$uftrace graph`
+
+ 함수 이름을 생략하면 main이 사용되고 해당 기능을 실행하는데 소요된 총 시간을 보여준다. 
+
+따라서, 아무리 많음 함수가 실행이 되더라도 한 줄로 뜸
+
+- `$ uftrace graph ultra_scan` : 많이 불리는 함수를 모아서 볼 수 있음
+
+ 
+
+* CASE5. 크롬에서 .json파일 로드하기
+
+`chrome://tracing`에서 <uftrace-osseu17-master/chrome_tracing_examples>에 있는 clang_internal.json파일을 로드한다.
+
+*크롬의 문제로 렉걸림 발생.
 
  
 
