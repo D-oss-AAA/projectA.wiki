@@ -61,14 +61,32 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 9. [설정] -> [저장소]의 컨트롤러:IDE의 광학드라이브를 `ubuntu-18.04.1-live-server-amd64.iso`로 설정한 후 확인을 누르면 셋팅이 완료된다.
 
 ## `uftrace` 설치방법
-`Git Bash`창을 킨다.
-`$sudo apt-get update && sudo`
+1.	`Git Bash`창을 킨다.
+2.	`$ sudo apt-get install build-esential git libelf-dev pkg-config`
+
+`sudo` 권한으로 `build-esential` 을 설치한다.
+3.	`$ sudo apt-get update && sudo apt-get –y upgrade`
+`sudo` 권한으로 `update`를 실행하고 `upgrade`를 진행한다.
+4.	`$ mkdir git && cd git`
+디렉터리 `git`을 생성하고 `git`으로 이동한다.
+5.	`$ git clone https://github.com/namhyung/uftrace.git` 으로 해당 주소를 클론한다.
+6.	`$ cd uftrace && make && sudo make install`
+`uftrace`로 이동하고 `make`한다. 그리고 `make install`한다.
+7.	`$ cd test && -pg s-abc.c && ../uftrace ./a.out && cat s-abc.c`
+`test`로 이동하고 위 설정을 입력하여 `uftrace`의 설치를 완료한다.
+
+	## uftrace 사용법
+	주어진 데이터 파일에서 `$ uftrace + 명령어(중에 알고자 하는 방향에 맞게 선택)`로 사용한다.
+1.	`$ uftrace -A fib@arg1 -R fib@retval fibonacci 5`
+C/C++의 실행 흐름에서 `function call`을 `tracing`하여 함수의 각 실행과정에서 걸리는 시간과 함수의 각 문장의 호출 횟수를 확인. 리턴 값을 `tracing`하여 `return value`를 `tracing`.
+2.	`$ uftrace report -s call`
+실행에 걸린 `Total time`과 `Self Time`, 또한 각 `function`이 호출된 `call count` 확인.
+3.	`$ uftrace graph`
+재호출된 함수와 `Total time, hit count` 확인
+4.	`$ uftrace dump –chrome`
+`.jason`의 `data`를 `tracing`한다.
 
 
-
-## `uftrace` 사용법
-
- 
 
 
  
