@@ -33,7 +33,7 @@ git을 사용함으로 오픈소스에 대한 전반적인 이해를 높일 수 
 2. 맨 처음 프로젝트 페이지를 가져올 때 clone이 아닌  remote를 사용해서 가져와야한다
 3. repository 생성시 organization을 설정 후 생성해야한다
 4. pull request후 rebase를 사용할 때 README파일을 수정 후 rebase --continue를 진행하고 강제로 push를 해야한다.
-(다양한 문제상황들 써주시면 더 좋습니다!)
+
 
  
 
