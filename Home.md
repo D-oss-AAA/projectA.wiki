@@ -1,11 +1,11 @@
 # 1)Git/Github PR로 이름쓰기 실습
 
 ## 실습과정설명 글 및 후기(소감)
-프로젝트 오너가 저장소를 생성 <br>
-`git bash`를 사용하여 원격저장소를 등록 후 `README`파일을 만들어 `push` <br>
-팀원 개개인이 저장소를 fork하고 `clone`하여 메시지를 `push`<br>
-`pull-request` 실행<br>
-`rebase`실행 후 팀원의 파일 모두 `merge`<br>
+1. 프로젝트 오너가 저장소를 생성 <br>
+2. `git bash`를 사용하여 원격저장소를 등록 후 `README`파일을 만들어 `push` <br>
+3. 팀원 개개인이 저장소를 fork하고 `clone`하여 메시지를 `push`<br>
+4. `pull-request` 실행<br>
+5. `rebase`실행 후 팀원의 파일 모두 `merge`<br>
 
 * `Push` 방법: `$ git push origin master`
 * `Pull Request` 방법: `push`이후 `fork`해서 만들어진 프로젝트 페이지로 이동<br>
