@@ -77,7 +77,7 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 
 * CASE1. `$uftrace info`
 
- 주어진 데이터 파일에 있는 정보 문서를 읽어준다.
+&nbsp 주어진 데이터 파일에 있는 정보 문서를 읽어준다.
 
  
 
