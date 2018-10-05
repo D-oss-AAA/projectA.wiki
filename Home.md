@@ -7,22 +7,22 @@
 `pull-request` 실행<br>
 `rebase`실행 후 팀원의 파일 모두 `merge`<br>
 
-* Push 방법: $ git push origin master
-* Pull Request 방법: push이후 fork해서 만들어진 프로젝트 페이지로 이동<br>
-		     New pull-request 버튼을 클릭  <br>
-		     Pull-request 보내기<br>
-		프로젝트 페이지에서 만들어진 pull-request 확인<br>
-* rebase를 쓰는 이유:  	commit을 역사의 한단위 '블럭' 이라 하고 블럭들의 모임을 'tree'라 할때<br>
-			내가 쌓은 불럭을 잠시 빼고 나머지 기준이 되는 tree를 최신 업데이트 한 후에<br>
+* `Push` 방법: `$ git push origin master`
+* `Pull Request` 방법: `push`이후 `fork`해서 만들어진 프로젝트 페이지로 이동<br>
+		     `New pull-request` 버튼을 클릭  <br>
+		     `Pull-request` 보내기<br>
+		프로젝트 페이지에서 만들어진 `pull-request` 확인<br>
+* `rebase`를 쓰는 이유:  	`commit`을 역사의 한단위 '블럭' 이라 하고 블럭들의 모임을 `tree`라 할때<br>
+			내가 쌓은 불럭을 잠시 빼고 나머지 기준이 되는 `tree`를 최신 업데이트 한 후에<br>
 			그 위에 다시 내 블럭을 쌓아 올릴때 사용<br>
-		    타인의 변경된 base위에 추가한 내 데이터를 올리기 위해<br>
-		    기존에 있던 내 base를 rewind하고 rebase해 준 후에 합쳐준다<br>
-	  쓰는 방법: <br>	$ git remote add upstream URL<br>
-			$ git fetch upstream master<br>
-			$ git rebase upstream/master<br>
-			  notepad로 수정<br>
-			$ git rebase --continue<br>
-			$ git push origin master -f<br>
+		    타인의 변경된 `base`위에 추가한 내 데이터를 올리기 위해<br>
+		    기존에 있던 내 `base`를 `rewind`하고 `rebase`해 준 후에 합쳐준다<br>
+	  쓰는 방법: <br>	`$ git remote add upstream URL`<br>
+			`$ git fetch upstream master`<br>
+			`$ git rebase upstream/master`<br>
+			  `notepad로 수정`<br>
+			`$ git rebase --continue`<br>
+			`$ git push origin master -f`<br>
 
 소감) github 프로그램의 의의를 알게됐다.<br>
         혼자서 문제를 해결하지 않고 팀원들의 힘을 모아 오류를 해결하는 그 모든것이 github다!<br>
