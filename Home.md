@@ -24,9 +24,10 @@
 			`$ git rebase --continue`<br>
 			`$ git push origin master -f`<br>
 
-소감) github 프로그램의 의의를 알게됐다.<br>
-        혼자서 문제를 해결하지 않고 팀원들의 힘을 모아 오류를 해결하는 그 모든것이 github다!<br>
-(Push하는방법, Pull Request 방법, rebase을 쓰는이유와 방법 포함)
+소감) <br>
+git을 사용함으로 오픈소스에 대한 전반적인 이해를 높일 수 있었다. 또한, github의 의의를 알게되었다.<br>
+### 혼자서 문제를 해결하지 않고 팀원들의 힘을 모아 오류를 해결하는 그 모든것이 github다!<br><br>
+
 -troubleshooting 사례 설명 (문제해결사례)
 1. 기존 README파일에 commit한 내용이 없어서 오류가 뜸 -> add후 commit을 해주어야 함
 2. 맨 처음 프로젝트 페이지를 가져올 때 clone이 아닌  remote를 사용해서 가져와야한다
