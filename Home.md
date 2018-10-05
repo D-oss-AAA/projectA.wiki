@@ -83,7 +83,7 @@ C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace fr
 
  주어진 데이터 파일에서 함수를 추적하여 하나하나 인쇄한다.
 
-`$uftrace replay -D #(number)` : DEPTH=#인 함수를 추적하여 보여준다.
+`$ uftrace replay -D #(number)` : DEPTH=#인 함수를 추적하여 보여준다.
 
 * CASE3. `$uftrace report`
 
