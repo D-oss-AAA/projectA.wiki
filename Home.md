@@ -1,7 +1,7 @@
 # 1)Git/Github PR로 이름쓰기 실습
 
 ## 실습과정설명 글 및 후기(소감)
-프로젝트 오너가 저장소를 생성
+프로젝트 오너가 저장소를 생성 <br>
 `git bash`를 사용하여 원격저장소를 등록 후 `README`파일을 만들어 `push`
 팀원 개개인이 저장소를 fork하고 `clone`하여 메시지를 `push`
 `pull-request` 실행
