@@ -34,8 +34,8 @@
 3. repository 생성시 organization을 설정 후 생성해야한다
 4. pull request후 rebase를 사용할 때 README파일을 수정 후 rebase --continue를 진행하고 강제로 push를 해야한다.
 
-#2) uftrace 프로젝트 소개#
-	##uftrace 란?##
+# 2) uftrace 프로젝트 소개
+	## uftrace 란?
 
 	C/C++프로그램을 위한 tracing 하는 기능으로, kernel의 ftrace framework를 모티브로 record하고 replay하는 기능이다.
 	
