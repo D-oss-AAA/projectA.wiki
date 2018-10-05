@@ -34,6 +34,7 @@
 3. `repository` 생성시 `organization`을 설정 후 생성해야한다
 4. `pull request`후 `rebase`를 사용할 때 `README`파일을 수정 후 `rebase --continue`를 진행하고 강제로 `push`를 해야한다.
 
+# 2)uftrace 프로젝트 소개
 ## `uftrace` 란?
 
 C/C++프로그램을 위한 `tracing` 하는 기능으로, `kernel`의 ftrace framework를 모티브로 `record`하고 `replay`하는 기능이다.
